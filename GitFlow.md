@@ -1,0 +1,1 @@
+Esse é o GitFlow... poderia ser chamado de Initial Commit se fosse a primeira página da wiki, mas como não é, vai GitFlow mesmo
