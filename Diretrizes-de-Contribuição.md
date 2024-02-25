@@ -1,4 +1,4 @@
-# Convenções de Commit para SpotMusic
+## Convenções de Commit para SpotMusic
 
 As convenções de commit são essenciais para manter um histórico de código claro e compreensível. Elas facilitam a leitura do log de commits e a identificação de mudanças específicas. A seguir, apresentamos as convenções de commit adotadas pela equipe SpotMusic.
 
