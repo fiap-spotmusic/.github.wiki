@@ -35,5 +35,6 @@ Estamos sempre em busca de melhorias e valorizamos a contribuição da comunidad
 - [Requisitos de PR](https://github.com/fiap-spotmusic/.github/wiki/Requisitos-de-PR)
 - [Versionamento dos Projetos](https://github.com/fiap-spotmusic/.github/wiki/Versionamento-dos-Projetos)
 - [fase 04 - SpotMusic Pitch.pptx](https://github.com/fiap-spotmusic/.github/files/14413601/fase.04.-.SpotMusic.Pitch.pptx)
+- [Solution sprint Fase 4 - Grupo 1 - Versão 2 - Arquitetura de Aplicações.pdf](https://github.com/fiap-spotmusic/.github/files/14413624/Solution.sprint.Fase.4.-.Grupo.1.-.Versao.2.-.Arquitetura.de.Aplicacoes.pdf)
 
 Agradecemos seu interesse e apoio à SpotMusic. Juntos, vamos criar a melhor experiência de streaming de música do mercado!
