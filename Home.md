@@ -36,5 +36,4 @@ Estamos sempre em busca de melhorias e valorizamos a contribuição da comunidad
 - [Versionamento dos Projetos](https://github.com/fiap-spotmusic/.github/wiki/Versionamento-dos-Projetos)
 - [fase 04 - SpotMusic Pitch.pptx](https://github.com/fiap-spotmusic/.github/files/14413601/fase.04.-.SpotMusic.Pitch.pptx)
 
-
 Agradecemos seu interesse e apoio à SpotMusic. Juntos, vamos criar a melhor experiência de streaming de música do mercado!
